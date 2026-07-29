@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Model artifacts
+models/*.pkl
+
+# Generated data
+data/*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
