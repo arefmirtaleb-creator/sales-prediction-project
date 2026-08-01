@@ -14,8 +14,6 @@ __pycache__/
 # Model artifacts
 models/*.pkl
 
-.dockerignore
-Dockerfile
 
 # OS / editor files
 .DS_Store
